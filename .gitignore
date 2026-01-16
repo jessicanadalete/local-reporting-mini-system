@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+
+# IDEs
+.vscode/
+
+#Data files
+data/transactions.csv
+
+# Outputs (generated files)
+outputs/
