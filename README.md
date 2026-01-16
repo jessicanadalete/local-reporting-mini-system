@@ -39,13 +39,11 @@ To run the project locally:
 1. Create a working copy of the sample file:
 
    - *macOS / Linux*
-     
-     cp data/transactions.sample.csv data/transactions.csv
+     data/transactions.sample.csv data/transactions.csv
      
 
    - *Windows (PowerShell)*
-     
-     Copy-Item data/transactions.sample.csv data/transactions.csv
+     data/transactions.sample.csv data/transactions.csv
      
 
   2. Run the pipeline as described in the sections above.
@@ -149,20 +147,6 @@ All final decisions and implementations were reviewed and applied manually.
 - A sample file should be used instead
 
 ---
-
-## Public Repository Guidance
-
-## Outputs folder
-- The outputs/ directory is intentionally ignored via .gitignore and should not be published
-
-## Input data
-- If the CSV is a dummy dataset provided for the case, it can be committed
-- If there is any chance the data is real or sensitive:
-  - Do not commit the file
-  - Provide a transactions.sample.csv
-  - Instruct users to create transactions.csv locally
-
-  ---
 
 ## Future Improvements (Next Iteration)
 
